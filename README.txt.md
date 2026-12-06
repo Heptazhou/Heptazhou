@@ -17,12 +17,12 @@ Here are some ideas to get you started:
 
  -->
 
-<!-- https://github.com/anuraghazra/github-readme-stats -->
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=heptazhou&card_width=359&count_private=true&disable_animations=true&hide_border=true&hide_rank=true&hide_title=false&include_all_commits=true&show_icons=true&theme=react)](./#gh-dark-mode-only)
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=heptazhou&card_width=359&count_private=true&disable_animations=true&hide_border=true&hide_rank=true&hide_title=false&include_all_commits=true&show_icons=true&theme=default)](./#gh-light-mode-only)
+<!-- https://github.com/stats-organization/github-stats-extended -->
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=heptazhou&card_width=359&count_private=true&disable_animations=true&hide_border=true&hide_rank=true&hide_title=false&include_all_commits=true&contribs_include_own_repos=true&show_icons=true&number_format=long&show=all_time_contribs,contributions&role=owner,collaborator,organization_member&theme=react)](./#gh-dark-mode-only)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=heptazhou&card_width=359&count_private=true&disable_animations=true&hide_border=true&hide_rank=true&hide_title=false&include_all_commits=true&contribs_include_own_repos=true&show_icons=true&number_format=long&show=all_time_contribs,contributions&role=owner,collaborator,organization_member&theme=default)](./#gh-light-mode-only)
 　<!--  -->
-[![Top Language](https://github-readme-stats.vercel.app/api/top-langs?langs_count=10&layout=compact&username=heptazhou&card_width=359&count_private=true&disable_animations=true&hide_border=true&hide=ini,json,markdown,text,yaml&exclude_repo=a2c,glibc,Icecat,img-cmp,Iosevnya,Librewolf-Windows,MmaActMan,pacman,ProxifierKeygen,Saranya&theme=react)](./#gh-dark-mode-only)
-[![Top Language](https://github-readme-stats.vercel.app/api/top-langs?langs_count=10&layout=compact&username=heptazhou&card_width=359&count_private=true&disable_animations=true&hide_border=true&hide=ini,json,markdown,text,yaml&exclude_repo=a2c,glibc,Icecat,img-cmp,Iosevnya,Librewolf-Windows,MmaActMan,pacman,ProxifierKeygen,Saranya&theme=default)](./#gh-light-mode-only)
+[![Top Language](https://github-stats-extended.vercel.app/api/top-langs?langs_count=20&layout=compact&username=heptazhou&card_width=359&count_private=true&disable_animations=true&hide_border=true&hide=desktop,git+attributes,ignore+list,text&exclude_repo=a2c,glibc,Icecat,img-cmp,Iosevnya,Librewolf-Windows,MmaActMan,pacman,ProxifierKeygen,Saranya&role=owner,collaborator&theme=react)](./#gh-dark-mode-only)
+[![Top Language](https://github-stats-extended.vercel.app/api/top-langs?langs_count=20&layout=compact&username=heptazhou&card_width=359&count_private=true&disable_animations=true&hide_border=true&hide=desktop,git+attributes,ignore+list,text&exclude_repo=a2c,glibc,Icecat,img-cmp,Iosevnya,Librewolf-Windows,MmaActMan,pacman,ProxifierKeygen,Saranya&role=owner,collaborator&theme=default)](./#gh-light-mode-only)
 
 <!-- https://github.com/vn7n24fzkq/github-profile-summary-cards -->
 
